@@ -2,59 +2,32 @@
 
 
 
-
-
-<details>
-    <summary> Contents </summary>
-
-### **Contents :**
-- Add Credential 
-    - UserPass
-    - Note
-        - edit Note
-    - key
-- Modify Credential 
-    - UserPass
-    - Keys
-- Show Credentials
-    - Userpass
-    - Note
-        - view markdown
-        - view from cli 
-    - Key
-    - Filter by appname username
-- Remove Credential 
-
-</details>
-
-
-
 ## Add New Credential
 
 ***Add Login Credential :*** \
-```ins [--T] ``` \
+```sq [--T] ``` 
 
 ***Add Quick Notes*** \
-``` ins [--N ] [--note ["Title"] ] ``` 
+``` sq [--N ] [--note ["Title"] ] ``` 
 
 ***Add Keys or contact Numbers*** \
-``` ins [--K ] [--keys ["Title"] ]```
+``` sq [--K ] [--keys ["Title"] ]```
 
 ## Show Credentials
 
-``` ins [--ls Service_Name] ```
+``` sq [--ls Service_Name] ```
 
 #### Available Services :
-  - [userpass]() ( User & Passwords )
-  - [keys ]()(Title & Key / Contact Number)
-  - [notes]() (Quick Notes)
+  - [passw](https://github.com/jis4nx/square-pass/wiki/services#passwords) ( User & Passwords )
+  - [keys ](https://github.com/jis4nx/square-pass/wiki/services#keys)(Title & Key / Contact Number)
+  - [notes](https://github.com/jis4nx/square-pass/wiki/services#notes) (Quick Notes)
 
 
-***eg :*** ``` ins [--ls [userpass] | [keys] | [notes]  ] 		```
+***eg :*** ``` sq [--ls [passw] | [keys] | [notes]  ] 		```
  
 
 
-## Filtering Args :
+### Filtering Args :
 
 
 #### ***Filter ls with filtering args***
@@ -64,113 +37,110 @@
 
 
 
+|              |  Flags        | Description                        |   Usage                                       |
+| ----------- |----------------| -----------------------------------|---------------------------------------------- |
+| -U          | --username     | Define Username To Filter Search   | ``` sq [--ls Service_name] [-U Username]  ``` |
+| -A          | --appname      | Define Appname To filter Search    | ```sq [--ls Service_name] [-A Appname]```     |
 
-
-
-|           	    |  Flags            | Description                                       |                                                     
-| ----------- |----------------| -----------------------------------         |						
-| -U          | --username     | Define Username To Filter Search   |			
-| -A          | --appname      | Define Appname To filter Search      |
-| -i          | --index        | Define Index Number                              |
-
+&nbsp; \
+&nbsp; 
 ***-U , --username :***
 *You can pass your username to filter out the list and grab your information* 
 
-``` ins [--ls Service_name] [-U Username]  ```
 
+***-A , --appname :*** Pass App's name with `--appname` or `-A` flag to filter out the credential with app's name
 
-***-A , --appname :*** 
-
-Pass App's name with `--appname` or `-A` flag to filter out the credential with app's name
-\
-
-***eg :*** ```ins [--ls Service_name] [-A Appname]  ```
-
-***-i , --index :*** \
-with index you can grab the exact Credential you're looking for . pass the index / id to find what you're looking for.  index keys are the unique key on a service table . 
-
-``` ins [--ls Service_name] [-I index_key] ```
+---
+&nbsp; \
+&nbsp; 
 
 ## -F , --findex ( Special Key )
 
 `-F` 	`--findex` is a special system to find your credentials easily  . Easy to write easy to remember .
 
-findex posses two separate part . the first part contain the service name and the second part contains the 
+findex posses two separate part . the first part contain the service name and the second part contasq the 
 index number . mixing both with "/" you can direct access to your credential .
 structure : `serviceName/indexNumber`
 
-eg : ` ins --ls -F ("password/23"|"notes/23"|"keys/23")`
-
-
-
+eg : ` sq --ls -F ("password/23"|"notes/23"|"keys/23")` \
+&nbsp; \
+&nbsp; 
 ## Modify Credential :
 
-> ``` ins -b [service_name] -i [index number]```
+``` sq -b [service_name] -i [index number]```
 
 
 
 *The Following command will ask you to re enter the credential , once you do that it will replace the old credential with new credential . ***If you leave any field blank it won't replace it  "Fear Not"****
 
-**N.B** : You'll not be able to modify notes !  ( sad isn't it ? )
+**N.B** : You'll not be able to modify notes !  ( sad isn't it ? ) \
+&nbsp; \
+&nbsp; 
 
 ## Remove Credential :
 
 ****To remove Credential use can use either this one :**** \
-```ins [-rm [seservice_name] ]  [-i index_number] ``` \
+```sq [-rm [seservice_name] ]  [-i index_number] ``` \
 ***or this one:*** \
-``` ins -rm [-f Specialkey]```
+``` sq -rm [-f Specialkey]```
 
 
 
-**Tip :** To delete all credentials you can use `--bigbang`  [Check Here](https://google.com)
+**Tip :** To delete all credentials you can use `--bigbang`  [Check Here](https://google.com)\
+&nbsp; \
+&nbsp; 
+
+---
 
 ### Optional Arguments
 
-||Globas     | Global    |
-|--|------------|----------|
-|-S | --sure      | To Set And Operation to  |
-|-C |  --copy     | Copy Secrets to the clipboard   |
-|-W | --warn    | warns for weak passwords
-|-R | --recent  | Prioritize Recent Events 
+|  |Args        | Description                     |Usage                                     |
+|--|------------|---------------------------------| -----------------------------------------|
+|-S | --sure    | To Set And Operation to         | ```sq [--ls passw] [-i 24] [--copy]```   |
+|-C |  --copy   | Copy Secrets to the clipboard   | ```sq [--ls passw] [-i 24] [--copy]```   |
+|-R | --recent  | Prioritize Recent Events        | ```sq [--ls Notes] [--recent] ```        |
+|-W | --warn    | warns for weak passwords        | `sq --pp [--warn] `                      |
 
 
- ***-C , --copy :***
+***-C , --copy :***
 
 `--copy` Copies the secret key directory to your clipboard ! \
-```ins [--ls Userpass] [-i 24] [--copy]```
+
 
  ***-R , --recent :***
 Shows recently modifies credential first \
-```ins [--ls Notes] [--recent] ```
+
 
 ***It'll show the credentials , or notes you recently added or modified .***
 It comes handy when you're looking for the information you recently 
 worked with .
 
 
-
  ***-W, --warn :***
 
 This is quite handy when it comes to add new credential , It'll let you know
-that you're password is quite weak and you should change it . 
-***`--warn` can be use with `--pp` to warn about the password you'll store***
+that you're password is quite weak and you should change it . \
+&nbsp; \
+&nbsp; 
 
-`ins --pp [--warn] `
+---
 
 # Extras :
 
 
 ###  -G , --generate :
 
-``` ins [-G password length]```  
+``` sq [-G password length]```  
 
-**Tip :** passing --copy argument will silently copy your generated to your clipboard ! (`ins [-G 8] [--copy]`)
+**Tip :** passing --copy argument will silently copy your generated to your clipboard ! (`sq [-G 8] [--copy]`) \
+&nbsp; \
+&nbsp; 
 
 ###  -\-BingBang :
 
 Bigbang Allows you to erase all your data 
 
-***Usage :*** ``` ins [--bigbang [Service_Name] ] ```
+***Usage :*** ``` sq [--bigbang [Service_Name] ] ```
 
 ***N.B :*** The Default Value will Erase everthing 
 
