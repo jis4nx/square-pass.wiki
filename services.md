@@ -15,7 +15,7 @@ It'll Ask your UserName Appname And Password !
 \
 ### ***Get All Your Passowrds in one piece***
 \
-And To see Your Saved passwords list or an indivisual password
+And To see Your Saved passwords list or an individual password
 Just type \
  `sq --ls passwd`
 
@@ -67,9 +67,9 @@ To view your keys
 It will return a list of you saved keys with title !
 
 
-### ***Access An Indivisual Key***
+### ***Access An Individual Key***
 
-To Access an indivisual key 
+To Access an individual key 
 
 ``` sq --cat keys/key_id ```
 
@@ -85,7 +85,7 @@ eg .``` sq --cat keys/key_id [--copy] [-C]```
 N.B: 
 
     - A key can not be saved without a title 
-    - an indivisual key can be copy copied directly to the clipboard
+    - an individual key can be copy copied directly to the clipboard
 
 
 # Notes
