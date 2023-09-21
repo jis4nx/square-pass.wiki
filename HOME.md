@@ -2,23 +2,19 @@
 
 <br>
 
-## Add New Credential
+### Add New Credential
 
 <br>
 
-🔐 ***Add Login Credential :*** ```sq -P ``` 
+🔐 ***Add Login Credential :*** ```sq -P ``` <br>
 
+📝 ***Add Quick Notes:*** ``` sq -N <Title> ```  <br>
 
-
-📝 ***Add Quick Notes:*** ``` sq -N <Title> ``` 
-
-
-📖 ***Add Keys or contact Numbers*** : ``` sq -K <KeyName>```
+📖 ***Add Keys or contact Numbers*** : ``` sq -K <KeyName>```<br>
 
 <br><br>
 
-
-## Show Credentials
+### Show Credentials
 
  ``` sq --ls [Service_Name] ```
 
@@ -28,27 +24,27 @@
   - [notes](https://github.com/jis4nx/square-pass/wiki/services#notes) (Quick Notes)
 
 
-***eg :*** ``` sq [--ls [passw] | [keys] | [notes]  ] 		```
+***eg :*** ``` sq --ls [passw] [keys] [notes]  ] ``` \
  
 
+<br>
 
-## Modify Credential :
+### Modify Credential :
 
-``` sq -b [service_name] -i [index number]```
+``` sq -U <service_name/index> ```
 
 
+The following command will ask you to re-enter the credentials; once you do that, it will replace the old credential with a new credential. *** If you leave any field blank, it won't replace "Fear Not." ***
 
-*The Following command will ask you to re enter the credential , once you do that it will replace the old credential with new credential . ***If you leave any field blank it won't replace it  "Fear Not"****
-
-**N.B** : You'll not be able to modify notes !  ( sad isn't it ? ) \
+**N.B** : You won't be able to modify notes.
 &nbsp; \
 &nbsp; 
 
-## Remove Credential :
+### Remove Credential :
 
 ```sq -rm <service_name/range> ``` 
 
-''' Range is the initial index to the last index seperated by '-' till you want to delete your credentials, looks like this: 4-9 '''
+''' Range is the initial index to the last index separated by '-' till you want to delete your credentials, looks like this: 4-9 '''
 
 
 
