@@ -1,21 +1,31 @@
 
 
-
+<br>
 
 ## Add New Credential
 
-***Add Login Credential :*** \
-```sq [--T] ``` 
+<br>
 
-***Add Quick Notes*** \
-``` sq [--N ] [--note ["Title"] ] ``` 
+🔐 ***Add Login Credential :*** 
 
-***Add Keys or contact Numbers*** \
-``` sq [--K ] [--keys ["Title"] ]```
+#### &nbsp;&nbsp; ```sq -P ``` 
+
+
+📝 ***Add Quick Notes*** 
+
+#### ``` sq -N [--notes] ["Title"] ``` 
+
+
+📖📞 ***Add Keys or contact Numbers*** 
+
+#### ``` sq -K [--keys ["Title"] ]```
+
+<br><br>
+
 
 ## Show Credentials
 
-``` sq [--ls Service_Name] ```
+``` sq --ls [Service_Name] ```
 
 #### Available Services :
   - [passw](https://github.com/jis4nx/square-pass/wiki/services#passwords) ( User & Passwords )
