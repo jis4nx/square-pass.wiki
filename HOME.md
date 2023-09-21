@@ -14,14 +14,15 @@
 
 <br><br>
 
-### Show Credentials
 
- ``` sq --ls [Service_Name] ```
-
-#### Available Services :
+### Available Services :
   - [passw](https://github.com/jis4nx/square-pass/wiki/services#passwords) ( User & Passwords )
   - [keys ](https://github.com/jis4nx/square-pass/wiki/services#keys)(Title & Key / Contact Number)
   - [notes](https://github.com/jis4nx/square-pass/wiki/services#notes) (Quick Notes)
+
+### Show Credentials
+
+ ``` sq --ls [Service_Name] ```
 
 
 ***eg :*** ``` sq --ls [passw] [keys] [notes]  ] ``` \
