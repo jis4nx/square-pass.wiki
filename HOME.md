@@ -8,18 +8,18 @@ If you have not set up your square pass successfully on your machine already, pl
 
 <br>
 
-- ***Add Login Credential :*** ```sq -P ``` <br>
+- **Add Login Credential &nbsp; :** &nbsp;&nbsp;&nbsp; ```sq -P ``` <br>
 
-- ***Add Quick Notes:*** ``` sq -N <Title> ```  <br>
+- **Add Quick Notes &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :** &nbsp;&nbsp;&nbsp; ``` sq -N <Title> ```  <br>
 
-- ***Add Keys or contact Numbers*** : ``` sq -K <KeyName>```<br>
+- **Add Keys &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :** &nbsp;&nbsp;&nbsp; ``` sq -K <KeyName>```<br>
 
 <br>
 
 ### Available Service-names :
-  - [passw](https://github.com/jis4nx/square-pass/wiki/services#passwords) ( User & Passwords )
-  - [keys ](https://github.com/jis4nx/square-pass/wiki/services#keys)(Title & Key / Contact Number)
-  - [notes](https://github.com/jis4nx/square-pass/wiki/services#notes) (Quick Notes)
+  - [passw :](https://github.com/jis4nx/square-pass/wiki/services#passwords) &nbsp; Passwords Manager
+  - [keys &nbsp;&nbsp; :](https://github.com/jis4nx/square-pass/wiki/services#keys)&nbsp;&nbsp;&nbsp;Key Manager
+  - [notes &nbsp;:](https://github.com/jis4nx/square-pass/wiki/services#notes) &nbsp; Notes Manager
 
 <br>
 
