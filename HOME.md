@@ -2,7 +2,7 @@
 
 If you have not set up your square pass successfully on your machine already, please read the setup process [here.](https://github.com/jis4nx/square-pass/wiki/services#passwords)
 
-⭐️ _**Read Q&N [here](https://github.com/jis4nx/square-pass/wiki#filtration-flags)**_  ⭐️
+⭐️ _**Read Frequently Asked QNA [here](https://github.com/jis4nx/square-pass/wiki/QNA.md)**_  ⭐️
 
 
 
