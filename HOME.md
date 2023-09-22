@@ -35,7 +35,7 @@ If you have not set up your square pass successfully on your machine already, pl
 
 _**⭐️ ||Required arguments are marked with an asterisk (*) at the end of the parameter name. Any arguments not marked with an asterisk are considered optional and will not result in errors if omitted. e.g, `sq --ls` requires `<service_name>` as a mandatory argument while `sq -N` optionally takes `<title>` ||**_
 
-
+_**Read more about filtering your output [here](https://github.com/jis4nx/square-pass/wiki/services#notes) **_ 
 
 <br>
 
@@ -67,41 +67,40 @@ The following command will ask you to re-enter the credentials; once you do that
 
 
 
-***-C , --copy :*** Copies the secret key directory to your clipboard if passed down. 
+***-d , --dupe :*** Copies the secret key directory to your clipboard if passed down. 
 
 <br><br>
- ***-R , --recent :*** Shows recently modifies credential first.
-
-
-***It'll show the credentials , or notes you recently added or modified .***
-It comes handy when you're looking for the information you recently 
-worked with .
+ ***-R , --recent :*** Shows recently modifies credential first (ASC).
 
 <br><br>
 
- ***-W, --warn :***
 
-This is quite handy when it comes to add new credential , It'll let you know
-that you're password is quite weak and you should change it . \
-&nbsp; \
-&nbsp; 
+ ***-s , --show (n) :*** Shows secret keys while typing hidden credentials .
+ ***-c , --count :*** Shows recently modifies credential first.
+ ***-i , --ignorecase :*** Shows recently modifies credential first.
 
 ---
 
-# Extras :
+### Filtration Flags
+
+one or more args
 
 
-###  -G , --generate :
+
+
+### Extras :  
+
+****-G , --generate :****
 
 ``` sq [-G password length]```  
 
 **Tip :** passing --copy argument will silently copy your generated to your clipboard ! (`sq [-G 8] [--copy]`) \
-&nbsp; \
+&nbsp; 
 &nbsp; 
 
-###  -\-BingBang :
+****--BIGBANG :****
 
-Bigbang Allows you to erase all your data 
+Bigbang Allows you to erase all your data at once. 
 
 ***Usage :*** ``` sq [--bigbang [Service_Name] ] ```
 
