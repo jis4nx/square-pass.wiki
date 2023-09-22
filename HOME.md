@@ -21,9 +21,9 @@ If you have not set up your square pass successfully on your machine already, pl
 <br>
 
 ### Available Service-names :
-  - [passw :](https://github.com/jis4nx/square-pass/wiki/services#passwords) &nbsp; Passwords Manager
-  - [keys &nbsp;&nbsp; :](https://github.com/jis4nx/square-pass/wiki/services#keys)&nbsp;&nbsp;&nbsp;Key Manager
-  - [notes &nbsp;:](https://github.com/jis4nx/square-pass/wiki/services#notes) &nbsp; Notes Manager
+  - **passw :** &nbsp; Passwords Manager
+  - **keys &nbsp;&nbsp; :**&nbsp;&nbsp;&nbsp;Key Manager
+  - **notes &nbsp;:** &nbsp; Notes Manager
 
 <br>
 
