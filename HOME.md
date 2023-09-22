@@ -119,6 +119,7 @@ Filtration flags allow you to sort out your output, for example, if you want to 
 
 <img src="https://scontent.fdac155-1.fna.fbcdn.net/v/t1.15752-9/379621387_326523343183889_5563876661855867029_n.png?_nc_cat=105&ccb=1-7&_nc_sid=ae9488&_nc_eui2=AeFDFtX7aA9ReGEvqAKepiFGQy7CGpJLDZJDLsIakksNkphxYPm6Imz7y86GZ623X4S82RhszVOe7DtdcjKCuNZ9&_nc_ohc=uUMuNofjdUEAX9_Z67o&_nc_ht=scontent.fdac155-1.fna&oh=03_AdTNayevMclfhADaAOa6IufMs2Y9f1vf_B0-MhXHqbe7uw&oe=65350AD9" width="450" height="280" align="right">
 
+<br>
 
 If passed down both flags by default, it will sort out all of the credentials that match even a single condition. <br> If you want to see the credentials that are true to both conditions, then pass `-b`. e.g `sq --ls passw -a <APPNAME> -u <USERNAME> -b`  
 
