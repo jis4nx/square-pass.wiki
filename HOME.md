@@ -1,16 +1,20 @@
 
 
+If you have not set up your square pass successfully on your machine already, please read the setup process [here.](https://github.com/jis4nx/square-pass/wiki/services#passwords)
+
 <br>
 
 ### Add New Credential
 
 <br>
 
-🔐 ***Add Login Credential :*** ```sq -P ``` <br>
+- ***Add Login Credential :*** ```sq -P ``` <br>
 
-📝 ***Add Quick Notes:*** ``` sq -N <Title> ```  <br>
+- ***Add Quick Notes:*** ``` sq -N <Title> ```  <br>
 
-📖 ***Add Keys or contact Numbers*** : ``` sq -K <KeyName>```<br>
+- ***Add Keys or contact Numbers*** : ``` sq -K <KeyName>```<br>
+
+
 
 <br><br>
 
@@ -22,17 +26,22 @@
 
 ### Show Credentials
 
- ``` sq --ls [Service_Name] ```
+ ``` sq --ls <Service_Name>* ```
 
 
 ***eg :*** ``` sq --ls [passw] [keys] [notes]  ] ``` \
  
+<br>
+
+_**⭐️ ||Required arguments are marked with an asterisk (*) at the end of the parameter name. Any arguments not marked with an asterisk are considered optional and will not result in errors if omitted. e.g, `sq --ls` requires `<service_name>` as a mandatory argument while `sq -N` optionally takes `<title>` ||**_
+
+
 
 <br>
 
 ### Modify Credential :
 
-``` sq -U <service_name/index> ```
+``` sq -U <service_name/index>* ```
 
 
 The following command will ask you to re-enter the credentials; once you do that, it will replace the old credential with a new credential. *** If you leave any field blank, it won't replace "Fear Not." ***
