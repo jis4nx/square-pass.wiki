@@ -14,10 +14,7 @@ If you have not set up your square pass successfully on your machine already, pl
 
 - ***Add Keys or contact Numbers*** : ``` sq -K <KeyName>```<br>
 
-
-
-<br><br>
-
+<br>
 
 ### Available Services :
   - [passw](https://github.com/jis4nx/square-pass/wiki/services#passwords) ( User & Passwords )
@@ -47,8 +44,7 @@ _**Read more about filtering your output [here](https://github.com/jis4nx/square
 The following command will ask you to re-enter the credentials; once you do that, it will replace the old credential with a new credential. *** If you leave any field blank, it won't replace "Fear Not." ***
 
 **N.B** : You won't be able to modify notes.
-&nbsp; \
-&nbsp; 
+
 
 ### Remove Credential :
 
@@ -59,20 +55,14 @@ The following command will ask you to re-enter the credentials; once you do that
 
 
 **Tip :** To delete all credentials you can use `--bigbang`  [Check Here](https://google.com)\
-&nbsp; \
-&nbsp; 
-
 ---
-
-
-
 
 ***-d , --dupe :*** Copies the secret key directory to your clipboard if passed down. 
 
-<br><br>
+<br>
  ***-R , --recent :*** Shows recently modifies credential first (ASC).
 
-<br><br>
+<br>
 
 
  ***-s , --show (n) :*** Shows secret keys while typing hidden credentials .
@@ -84,7 +74,6 @@ The following command will ask you to re-enter the credentials; once you do that
 ### Filtration Flags
 
 one or more args
-
 
 
 
