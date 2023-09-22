@@ -4,7 +4,7 @@
 
 * Installation & Guide
 
-* Commands 
+* [Commands](https://github.com/jis4nx/square-pass/wiki/ASCIITABLE.md) 
 
 * Available services
 
