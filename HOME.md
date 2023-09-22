@@ -66,7 +66,7 @@ e.g, to view your 'That one fake Instagram' password, which you know is in 10th 
 
 ⭐️ _**Read more about filtering your output [here](https://github.com/jis4nx/square-pass/wiki#filtration-flags)**_  ⭐️
 
-⭐️ _**Read more about configuring your output theme [here](https://github.com/jis4nx/square-pass/wiki#filtration-flags)**_  ⭐️
+⭐️ _**Read more about configuring your output theme [here](https://github.com/jis4nx/square-pass/wiki#config-output-table-theme)**_  ⭐️
 
 
 <br>
