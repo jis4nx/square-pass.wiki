@@ -96,7 +96,6 @@ The following command will ask you to re-enter the credentials; once you do that
 
 ```sq -rm <service_name/id>* ``` 
 
-**Tip :** To delete all credentials you can use [`--bigbang`](https://google.com)
 
 <br>
 
@@ -178,7 +177,7 @@ The filtration feature is only available with `--ls` command till now.
 Your configuration file is stored in ` ~/.config/sqpass/config.yaml `, and if you are doing configurations, 
 boy you don't need reading documents here, it's already simple, and you already know what to do. 
 
-The colors supported in config,are [here]()
+The colors supported in config,are [here](https://rich.readthedocs.io/en/stable/appendix/colors.html)
 
 
 
