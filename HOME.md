@@ -21,6 +21,8 @@ If you have not set up your square pass successfully on your machine already, pl
   - [keys ](https://github.com/jis4nx/square-pass/wiki/services#keys)(Title & Key / Contact Number)
   - [notes](https://github.com/jis4nx/square-pass/wiki/services#notes) (Quick Notes)
 
+<br>
+
 ### Show Credentials
 
  ``` sq --ls <Service_Name>* ```
@@ -45,7 +47,6 @@ If you have not set up your square pass successfully on your machine already, pl
 _**|| e.g, `sq --ls` requires `<service_name>` as a mandatory argument while `sq -N` optionally takes `<title>` ||**_
 
 ---
-<br>
 
 ### Modify Credential :
 
@@ -56,43 +57,66 @@ The following command will ask you to re-enter the credentials; once you do that
 
 **N.B** : You won't be able to modify notes.
 
+<br>
 
 ### Remove Credential :
 
-```sq -rm <service_name/range> ``` 
+```sq -rm <service_name/id> ``` 
 
-''' Range is the initial index to the last index separated by '-' till you want to delete your credentials, looks like this: 4-9 '''
+**Tip :** To delete all credentials you can use [`--bigbang`](https://google.com)
 
+<br>
 
-
-**Tip :** To delete all credentials you can use `--bigbang`  [Check Here](https://google.com)\
 ---
+
+<br>
+
+### Filtration Flags
+
+one or more args
+
+---
+
+<br>
+
+
+
+Centered TExt
+
+<br>
 
 ***-d , --dupe :*** Copies the secret key directory to your clipboard if passed down. 
 
 <br>
+
  ***-R , --recent :*** Shows recently modifies credential first (ASC).
 
 <br>
 
 
  ***-s , --show (n) :*** Shows secret keys while typing hidden credentials .
+
+<br>
+
  ***-c , --count :*** Shows recently modifies credential first.
- ***-i , --ignorecase :*** Shows recently modifies credential first.
 
----
+<br> 
 
-### Filtration Flags
+***-i , --ignorecase :*** Shows recently modifies credential first.
 
-one or more args
 
-_**-l, --log :**_
+
+****-l, --logcache :****
+
 ```sq -l``` allows you to cache your master password for a desired amount of time.
+
+<br>
 
 ****-G , --generate :**** ``` sq -G <length> ```  
 
-**Tip :** passing --copy argument will silently copy your generated to your clipboard ! (`sq [-G 8] [--copy]`) \
+**Tip :** passing --copy argument will silently copy your generated to your clipboard ! (`sq [-G 8] [--copy]`) 
 
+<br>
 
 ****--BIGBANG :****
 
