@@ -31,7 +31,7 @@ If you have not set up your square pass successfully on your machine already, pl
 <br>
 
  
-⭐️ _**Read more about filtering your output [here](https://github.com/jis4nx/square-pass/wiki/HOME#filtration-flags)**_  ⭐️
+⭐️ _**Read more about filtering your output [here](https://github.com/jis4nx/square-pass/wiki#filtration-flags)**_  ⭐️
 
 <br>
 
