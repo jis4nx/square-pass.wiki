@@ -110,15 +110,6 @@ Bigbang Allows you to erase all your data at once.
 
 
 
-### Command Table at a glance
-
-|  |Args        | Description                     |Usage                                     |
-|--|------------|---------------------------------| -----------------------------------------|
-|-S | --sure    | To Set And Operation to         | ```sq [--ls passw] [-i 24] [--copy]```   |
-|-C |  --copy   | Copy Secrets to the clipboard   | ```sq [--ls passw] [-i 24] [--copy]```   |
-|-R | --recent  | Prioritize Recent Events        | ```sq [--ls Notes] [--recent] ```        |
-|-W | --warn    | warns for weak passwords        | `sq --pp [--warn] `                      |
-
 
 
 
