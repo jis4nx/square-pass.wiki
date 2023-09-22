@@ -18,4 +18,4 @@
   - [Update credentials](https://github.com/jis4nx/square-pass/wiki#modify-credential-)
   - [Remove credentials](https://github.com/jis4nx/square-pass/wiki#remove-credential-)
   - [Configure](https://github.com/jis4nx/square-pass/wiki#config-output-table-theme)
-
+  - [Other Command](https://github.com/jis4nx/square-pass/wiki#other-commands)
