@@ -4,31 +4,41 @@ options:
 
 Command ::
 
-  --ls [SHOWLIST], --showlist [SHOWLIST]
-                        Shows Credential
+  -n,    --normal          Show key while typing
+  -i,    --ignorecase      Index for the credential update
+  -C,    --copy            Copy to clipboard
+  -r,    --recent          Show recently modified credentials
+  -c,    --count           Counts reused credential
+
+
+CRUD ::
+
+  -P,    --passw       Add new credential
+  -K ,   --keypass      Add Key
+  -N ,   --note []      Add Note
+
+
+  --ls , --showlist     Shows Credential
+  -U , --update         Update your credential with service name  
   --rm , --remove       remove a credential
-  -n, --normal          Show key while typing
-  -P, --passw           Add new credential
+  -cat , --cat          View File
+
 
 Options ::
 
-  -U , --update         Update your credential with service name
-  -l [], --login []     Login to remember password
-  -cat , --cat          View File
-  -c  , --count         Counts reused credential
-  -K [KEYPASS], --keypass [KEYPASS]
-                        Add Key
-  -N [], --note []      Add Note
+
+
+
   -u , --username       Filter by Username
   -a , --appname        Filter by Appname
   -b, --bp              Filter by both username and password
-  -i, --ignorecase      Index for the credential update
-  -C, --copy            Copy to clipboard
-  -r, --recent          Show recently modified credentials
-  -g [GENERATE], --gen [GENERATE]
-                        Generate Advance & Strong Pass
-  -e EXPORT [EXPORT ...], --export EXPORT [EXPORT ...]
-                        Generate Advance & Strong Pass
+  
+
+  
+  -g, --gen           Generate Advance & Strong Pass
+  -e, --export         exports all creds
+  -l , --login          Login to remember password
+                        
 
 Often Args ::
 
