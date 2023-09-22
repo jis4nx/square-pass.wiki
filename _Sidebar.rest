@@ -1,0 +1,43 @@
+![home]()
+
+
+options:
+  -h, --help            show this help message and exit
+
+Command ::
+
+  --ls [SHOWLIST], --showlist [SHOWLIST]
+                        Shows Credential
+  --rm , --remove       remove a credential
+  -n, --normal          Show key while typing
+  -P, --passw           Add new credential
+
+Options ::
+
+  -U , --update         Update your credential with service name
+  -l [], --login []     Login to remember password
+  -cat , --cat          View File
+  -c  , --count         Counts reused credential
+  -K [KEYPASS], --keypass [KEYPASS]
+                        Add Key
+  -N [], --note []      Add Note
+  -u , --username       Filter by Username
+  -a , --appname        Filter by Appname
+  -b, --bp              Filter by both username and password
+  -i, --ignorecase      Index for the credential update
+  -C, --copy            Copy to clipboard
+  -r, --recent          Show recently modified credentials
+  -g [GENERATE], --gen [GENERATE]
+                        Generate Advance & Strong Pass
+  -e EXPORT [EXPORT ...], --export EXPORT [EXPORT ...]
+                        Generate Advance & Strong Pass
+
+Often Args ::
+
+  --bigbang [boom | passw | keys | notes]
+                        Erase Service information
+
+
+
+
+
