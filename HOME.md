@@ -40,12 +40,20 @@ If you have not set up your square pass successfully on your machine already, pl
 
 Gives:
 
-<img src="https://scontent.fdac155-1.fna.fbcdn.net/v/t1.15752-9/379621387_326523343183889_5563876661855867029_n.png?_nc_cat=105&ccb=1-7&_nc_sid=ae9488&_nc_eui2=AeFDFtX7aA9ReGEvqAKepiFGQy7CGpJLDZJDLsIakksNkphxYPm6Imz7y86GZ623X4S82RhszVOe7DtdcjKCuNZ9&_nc_ohc=uUMuNofjdUEAX9_Z67o&_nc_ht=scontent.fdac155-1.fna&oh=03_AdTNayevMclfhADaAOa6IufMs2Y9f1vf_B0-MhXHqbe7uw&oe=65350AD9" width="450" height="280">
+<img src="https://i.imgur.com/pY9xdL5.png">
 
 
 <br>
 
+#### Login to remember your password for certain time:
+
+As the following name suggests, you can directly access one particular credential by a special method.
+
+`sq -l`
+
+<img src="https://i.imgur.com/CIPVgIN.png">
 <br>
+
 
 #### Cat A Credential:
 
@@ -57,7 +65,7 @@ Of course, this one is more handy as you can directly access what you want, but 
 
 e.g, to view your 'That one fake Instagram' password, which you know is in 10th index. `sq -cat passw/10` gives:
 
-<img src="https://scontent.fdac155-1.fna.fbcdn.net/v/t1.15752-9/379621387_326523343183889_5563876661855867029_n.png?_nc_cat=105&ccb=1-7&_nc_sid=ae9488&_nc_eui2=AeFDFtX7aA9ReGEvqAKepiFGQy7CGpJLDZJDLsIakksNkphxYPm6Imz7y86GZ623X4S82RhszVOe7DtdcjKCuNZ9&_nc_ohc=uUMuNofjdUEAX9_Z67o&_nc_ht=scontent.fdac155-1.fna&oh=03_AdTNayevMclfhADaAOa6IufMs2Y9f1vf_B0-MhXHqbe7uw&oe=65350AD9" width="450" height="280">
+<img src="https://i.imgur.com/yyf30oO.png">
 
 <br>
 
@@ -99,6 +107,7 @@ The following command will ask you to re-enter the credentials; once you do that
 
 <br>
 
+
 ---
 
 
@@ -114,9 +123,7 @@ Filtration flags allow you to sort out your output, for example, if you want to 
 
 <br>
 
-<img src="https://scontent.fdac155-1.fna.fbcdn.net/v/t1.15752-9/379621387_326523343183889_5563876661855867029_n.png?_nc_cat=105&ccb=1-7&_nc_sid=ae9488&_nc_eui2=AeFDFtX7aA9ReGEvqAKepiFGQy7CGpJLDZJDLsIakksNkphxYPm6Imz7y86GZ623X4S82RhszVOe7DtdcjKCuNZ9&_nc_ohc=uUMuNofjdUEAX9_Z67o&_nc_ht=scontent.fdac155-1.fna&oh=03_AdTNayevMclfhADaAOa6IufMs2Y9f1vf_B0-MhXHqbe7uw&oe=65350AD9" width="320" height="280">
-
-<img src="https://scontent.fdac155-1.fna.fbcdn.net/v/t1.15752-9/379621387_326523343183889_5563876661855867029_n.png?_nc_cat=105&ccb=1-7&_nc_sid=ae9488&_nc_eui2=AeFDFtX7aA9ReGEvqAKepiFGQy7CGpJLDZJDLsIakksNkphxYPm6Imz7y86GZ623X4S82RhszVOe7DtdcjKCuNZ9&_nc_ohc=uUMuNofjdUEAX9_Z67o&_nc_ht=scontent.fdac155-1.fna&oh=03_AdTNayevMclfhADaAOa6IufMs2Y9f1vf_B0-MhXHqbe7uw&oe=65350AD9" width="320" height="280">
+<img src="https://i.imgur.com/NwtYhdu.png">
 
 <br><br>
 
